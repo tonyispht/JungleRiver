@@ -1,0 +1,14 @@
+{
+  "name": "jungleriver",
+  "version": "1.0.0",
+  "description": "Green River Drift: an endless jungle river canoe float",
+  "scripts": {
+    "build": "python3 build.py"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.187.0"
+  }
+}
